@@ -4,3 +4,6 @@ workflowy-export.json
 !package.json
 !package-lock.json
 !tsconfig.json
+
+# Wrangler build artifacts
+.wrangler/

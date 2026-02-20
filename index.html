@@ -1030,6 +1030,33 @@
       height: 20px;
       fill: #fff;
     }
+
+    /* Setup footer */
+    .setup-footer {
+      position: absolute;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.6;
+    }
+
+    .setup-footer a {
+      color: #fff;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .setup-footer a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    .footer-separator {
+      margin: 0 12px;
+      opacity: 0.5;
+    }
   </style>
 </head>
 <body>
@@ -1094,6 +1121,12 @@
         <span id="setup-loading-text"></span>
       </div>
     </div>
+
+    <footer class="setup-footer">
+      <span>Made by <a href="https://x.com/tigerbythetail_" target="_blank">Rodolfo Terriquez</a></span>
+      <span class="footer-separator">|</span>
+      <a href="https://github.com/rodolfo-terriquez/workflowy-unwrapped" target="_blank">View source</a>
+    </footer>
   </div>
 
   <nav class="nav-dots" id="nav-dots"></nav>
